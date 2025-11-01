@@ -1,0 +1,1 @@
+rootProject.name = "DevKit_Sem_6_Gradle"
